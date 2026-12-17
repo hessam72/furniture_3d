@@ -25,6 +25,9 @@ const IMMUTABLE_ASSET_PATHS = [
 ];
 
 const nextConfig = {
+  // Self-contained server in .next/standalone for the Docker image. It does not
+  // copy public/ or .next/static; the Dockerfile does that. @see Dockerfile
+  output: 'standalone',
   transpilePackages: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing'],
   compiler: {
     // Strip console.* from production bundles (debug logging stays in dev)

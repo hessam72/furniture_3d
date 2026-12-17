@@ -1,0 +1,25 @@
+.git
+.gitignore
+.claude
+node_modules
+.next
+out
+data
+*.log
+.env*
+*.tsbuildinfo
+next-env.d.ts
+
+Dockerfile
+.dockerignore
+docker-compose*.yml
+ecosystem.config.cjs
+arch-docs
+*.md
+
+# Mounted from the host at runtime (see docker-compose.yml); never baked in.
+public/models
+public/ktx-optimized
+public/store-models
+public/images/parts
+public/out
